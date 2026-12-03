@@ -37,7 +37,29 @@
           "NSMicrophoneUsageDescription": "Apple’s screen broadcast controls can access the microphone if you turn it on. Revx does not send microphone audio to the bike.",
           "NSMotionUsageDescription": "Revx uses phone motion to estimate the lean angle of your mounted phone."
         }
-      }
+      },
+      "screenshots": [
+        {
+          "imageURL": "https://ne0n-apex.github.io/revx/screenshots/driving-dashboard.png",
+          "width": 800,
+          "height": 384
+        },
+        {
+          "imageURL": "https://ne0n-apex.github.io/revx/screenshots/custom-dashboard.png",
+          "width": 800,
+          "height": 384
+        },
+        {
+          "imageURL": "https://ne0n-apex.github.io/revx/screenshots/sport-dashboard.png",
+          "width": 800,
+          "height": 384
+        },
+        {
+          "imageURL": "https://ne0n-apex.github.io/revx/screenshots/track-dashboard.png",
+          "width": 800,
+          "height": 384
+        }
+      ]
     }
   ],
   "news": []
