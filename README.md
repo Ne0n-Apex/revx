@@ -7,7 +7,7 @@
 **Your ride. Your display.**  
 A configurable iPhone dashboard for compatible motorcycle displays, by **Neon Apex**.
 
-[Website & installation](https://ne0n-apex.github.io/revx/) · [AltStore source](https://ne0n-apex.github.io/revx/source.json) · [Data & permissions](https://ne0n-apex.github.io/revx/data.html) · [Download checksums](https://ne0n-apex.github.io/revx/checksums.txt)
+[Website](https://ne0n-apex.github.io/revx/) · [Installation & source](https://ne0n-apex.github.io/revx/source.html) · [AltStore source](https://ne0n-apex.github.io/revx/source.json) · [Data & permissions](https://ne0n-apex.github.io/revx/data.html) · [Download checksums](https://ne0n-apex.github.io/revx/checksums.txt)
 
 ## What Revx does
 
