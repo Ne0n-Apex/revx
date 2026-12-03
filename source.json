@@ -1,0 +1,44 @@
+{
+  "name": "Revx",
+  "identifier": "com.revx.altstore.source",
+  "subtitle": "Your ride. Your display.",
+  "description": "Testing releases of Revx by Neon Apex for compatible displays.",
+  "iconURL": "https://ne0n-apex.github.io/revx/icon.png",
+  "website": "https://ne0n-apex.github.io/revx/",
+  "tintColor": "#008FFF",
+  "apps": [
+    {
+      "name": "Revx",
+      "bundleIdentifier": "com.motomirror.prototype.experimental",
+      "developerName": "Neon Apex",
+      "subtitle": "A dashboard for your ride.",
+      "localizedDescription": "Revx brings a configurable riding dashboard to compatible motorcycle TFT displays over Wi-Fi. Choose Driving, Custom, Sport, or Track layouts, follow navigation, review rides, and use Screen Mirror. This is a testing release; compatibility depends on the display hardware, firmware, and supported connection method. Requires iOS 17 or later. Preserve the ScreenMirror app extension when installing. Free Apple accounts require regular refreshes through AltStore Classic.",
+      "iconURL": "https://ne0n-apex.github.io/revx/icon.png",
+      "tintColor": "#008FFF",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "0.8.16",
+          "buildVersion": "53",
+          "date": "2026-11-29",
+          "localizedDescription": "Updates Track with the selected detailed motorcycle image and a GPS information strip: altitude, coordinates, heading and location accuracy, alongside trip, ride time and wind. GPS speed stays in the large dial. Uses real phone readings and hides stale, invalid or stopped GPS details. Location accuracy is shown instead of a satellite count. The motorcycle illustration stays upright while live lean labels update. Removes unused 3D assets/code. Existing dashboards and Screen Mirror are retained. Physical-display testing is still needed.",
+          "downloadURL": "https://ne0n-apex.github.io/revx/Revx-0.8.16-53.ipa",
+          "size": 5911832,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Revx sends video to your motorcycle over Wi-Fi.",
+          "NSAppleMusicUsageDescription": "Revx shows the track and artist playing in the Music app on your bike’s dashboard.",
+          "NSCameraUsageDescription": "Revx scans the pairing QR code on your display.",
+          "NSLocationWhenInUseUsageDescription": "Revx uses your location to show maps and update speed, course, and distance while the ride dashboard is running.",
+          "NSMicrophoneUsageDescription": "Apple’s screen broadcast controls can access the microphone if you turn it on. Revx does not send microphone audio to the bike.",
+          "NSMotionUsageDescription": "Revx uses phone motion to estimate the lean angle of your mounted phone."
+        }
+      }
+    }
+  ],
+  "news": []
+}
