@@ -12,11 +12,20 @@
       "bundleIdentifier": "com.motomirror.prototype.experimental",
       "developerName": "Neon Apex",
       "subtitle": "Your personal ride dashboard.",
-      "localizedDescription": "Make your display your own. Revx brings navigation, ride information, and screen mirroring to compatible motorcycle displays over Wi-Fi.\n\nCHOOSE YOUR VIEW\nExplore Driving, Custom, Sport, and Track dashboards. Personalize your layout with GPS speed, heading, phone lean, weather, wind, and supported music information.\n\nPLAN AND REVIEW YOUR RIDE\nSearch destinations, compare routes, follow turn guidance, and review recorded rides.\n\nSHARE YOUR SCREEN\nUse Revx Screen Mirror to send available iPhone screen content to your compatible display. Keep the broadcast extension included when installing.\n\nGET STARTED\nRequires iOS 17 or later, a compatible Wi-Fi display, and a signing tool such as AltStore Classic. Free Apple accounts normally require a refresh every seven days. Compatibility and feature availability depend on your display, permissions, and service access. Set up your dashboard while parked.",
+      "localizedDescription": "Make your display your own. Revx brings navigation, ride information, and screen mirroring to compatible motorcycle displays over Wi-Fi.\n\nCHOOSE YOUR VIEW\nExplore Driving, Custom, Sport, and Track dashboards. Personalize your layout with GPS speed, heading, lean angle, weather, wind, and supported music information.\n\nPLAN AND REVIEW YOUR RIDE\nSearch destinations, compare routes, follow turn guidance, and review recorded rides.\n\nSHARE YOUR SCREEN\nUse Revx Screen Mirror to send available iPhone screen content to your compatible display. Keep the broadcast extension included when installing.\n\nGET STARTED\nRequires iOS 17 or later, a compatible Wi-Fi display, and a signing tool such as AltStore Classic. Free Apple accounts normally require a refresh every seven days. Compatibility and feature availability depend on your display, permissions, and service access. Set up your dashboard while parked.",
       "iconURL": "https://ne0n-apex.github.io/revx/icon.png",
       "tintColor": "#008FFF",
       "category": "utilities",
       "versions": [
+        {
+          "version": "0.8.17",
+          "buildVersion": "54",
+          "date": "2026-12-14",
+          "localizedDescription": "Save track images and maps, review laps and lean events, and replay recorded rides. Track Settings groups the controls in one place. This update also adds dashboard themes and GPS recording indicators. Voice guidance is temporarily disabled. On-screen directions remain available.",
+          "downloadURL": "https://ne0n-apex.github.io/revx/Revx-0.8.17-54.ipa",
+          "size": 6395594,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.8.16",
           "buildVersion": "53",
@@ -30,10 +39,10 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSLocalNetworkUsageDescription": "Revx sends video to your motorcycle over Wi-Fi.",
           "NSAppleMusicUsageDescription": "Revx shows the track and artist playing in the Music app on your bike’s dashboard.",
-          "NSCameraUsageDescription": "Revx scans the pairing QR code on your display.",
-          "NSLocationWhenInUseUsageDescription": "Revx uses your location to show maps and update speed, course, and distance while the ride dashboard is running.",
+          "NSCameraUsageDescription": "Revx scans the MotoPlay pairing QR code on your motorcycle display.",
+          "NSLocalNetworkUsageDescription": "Revx sends video to your motorcycle over Wi-Fi.",
+          "NSLocationWhenInUseUsageDescription": "Revx uses your location for ride navigation and to map tracks and time laps during a track session.",
           "NSMicrophoneUsageDescription": "Apple’s screen broadcast controls can access the microphone if you turn it on. Revx does not send microphone audio to the bike.",
           "NSMotionUsageDescription": "Revx uses phone motion to estimate the lean angle of your mounted phone."
         }

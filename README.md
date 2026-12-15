@@ -67,18 +67,11 @@ New releases are published through the same AltStore source. Open **My Apps** in
 **Refresh All** renews app signing; it does not by itself mean a new Revx version has been installed. Check the version shown in Revx after updating. See [how source updates work](https://faq.altstore.io/developers/updating-apps).
 
 <!-- latest-release:start -->
-### Latest release — 0.8.16 (53)
+### Latest release — 0.8.17 (54)
 
-- Replaces Track’s simplified 3D motorcycle with detailed motorcycle artwork.
-- Keeps the live phone-lean angle and direction visible beside the steady illustration.
-- Fits the detailed image inside the panel while preserving its proportions.
-- Adds live coordinates and GPS accuracy to the lower strip alongside altitude and heading.
-- Hides GPS details when tracking is off or readings are stale or invalid.
-- Uses location accuracy rather than estimating a satellite count.
-- Simplifies the artwork code and removes the unused 3D generator and frame atlas.
-- Retains the existing dashboards and Screen Mirror extension.
+Save track images and maps, review laps and lean events, and replay recorded rides. Track Settings groups the controls in one place. This update also adds dashboard themes and GPS recording indicators. Voice guidance is temporarily disabled. On-screen directions remain available.
 
-The build and automated checks passed. The visual update still needs testing on a physical display. Lean is a phone-based estimate, not a bike telemetry measurement.
+Physical-device testing is still needed.
 <!-- latest-release:end -->
 
 ## Troubleshooting & feedback
