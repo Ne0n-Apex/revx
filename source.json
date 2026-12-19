@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.8.18",
+          "buildVersion": "55",
+          "date": "2026-12-18",
+          "localizedDescription": "• End Ride now clears the GPS track and lap display. With GPS active, a saved circuit appears within 40 meters and disappears beyond 100 meters. Your history stays saved.\n• Review session results and see total completed laps for each start/finish line.\n• Preview and share reports as PNG or PDF. The track name, date and outline are off by default.\n• Automatic day and night mode follows local sunrise and sunset. Customize Sport colors for each mode and undo layout edits.\n• Check GPS, ride recording and lap status in Track Settings.\n• Removed Add from Photos from Track images & maps. Saved images and map snapshots remain available.",
+          "downloadURL": "https://ne0n-apex.github.io/revx/Revx-0.8.18-55.ipa",
+          "size": 6559423,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.8.17",
           "buildVersion": "54",
           "date": "2026-12-14",

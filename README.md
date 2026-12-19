@@ -67,9 +67,14 @@ New releases are published through the same AltStore source. Open **My Apps** in
 **Refresh All** renews app signing; it does not by itself mean a new Revx version has been installed. Check the version shown in Revx after updating. See [how source updates work](https://faq.altstore.io/developers/updating-apps).
 
 <!-- latest-release:start -->
-### Latest release — 0.8.17 (54)
+### Latest release — 0.8.18 (55) · December 18, 2026
 
-Save track images and maps, review laps and lean events, and replay recorded rides. Track Settings groups the controls in one place. This update also adds dashboard themes and GPS recording indicators. Voice guidance is temporarily disabled. On-screen directions remain available.
+- End Ride now clears the GPS track and lap display. With GPS active, a saved circuit appears within 40 meters and disappears beyond 100 meters. Your history stays saved.
+- Review session results and see total completed laps for each start/finish line.
+- Preview and share reports as PNG or PDF. The track name, date and outline are off by default.
+- Automatic day and night mode follows local sunrise and sunset. Customize Sport colors for each mode and undo layout edits.
+- Check GPS, ride recording and lap status in Track Settings.
+- Removed Add from Photos from Track images & maps. Saved images and map snapshots remain available.
 
 Physical-device testing is still needed.
 <!-- latest-release:end -->
