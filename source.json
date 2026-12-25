@@ -18,6 +18,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "0.8.19",
+          "buildVersion": "56",
+          "date": "2026-12-24",
+          "localizedDescription": "• Added six selectable REVX dashboards, including separate Apex and Circuit views.\n• Added an optional GPS speed limit indicator across all six layouts, with a red alert when speed is above a mapped limit. Coverage depends on available map data.\n• Circuit can show GPS speed or Apple Maps in its center panel.\n• Refined the Redline RPM gauge and added a startup sweep when live RPM connects.\n• Updated the REVX icon color pack and simplified map and layout settings.",
+          "downloadURL": "https://ne0n-apex.github.io/revx/Revx-0.8.19-56.ipa",
+          "size": 19094238,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "0.8.18",
           "buildVersion": "55",
           "date": "2026-12-18",
@@ -49,7 +58,8 @@
         "entitlements": [],
         "privacy": {
           "NSAppleMusicUsageDescription": "Revx shows the track and artist playing in the Music app on your bike’s dashboard.",
-          "NSCameraUsageDescription": "Revx scans the MotoPlay pairing QR code on your motorcycle display.",
+          "NSBluetoothAlwaysUsageDescription": "Revx reads live bike data from your Bluetooth OBD adapter.",
+          "NSCameraUsageDescription": "Revx uses the camera to scan the pairing QR code on your display.",
           "NSLocalNetworkUsageDescription": "Revx sends video to your motorcycle over Wi-Fi.",
           "NSLocationWhenInUseUsageDescription": "Revx uses your location for ride navigation and to map tracks and time laps during a track session.",
           "NSMicrophoneUsageDescription": "Apple’s screen broadcast controls can access the microphone if you turn it on. Revx does not send microphone audio to the bike.",
