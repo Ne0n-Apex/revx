@@ -19,6 +19,15 @@
       "versions": [
         {
           "version": "0.8.19",
+          "buildVersion": "57",
+          "date": "2026-12-24",
+          "localizedDescription": "• Added six selectable REVX dashboards, including separate Apex and Circuit views.\n• Added an optional GPS speed limit indicator across all six layouts, with a red alert when speed is above a mapped limit. Coverage depends on available map data.\n• Circuit can show GPS speed or Apple Maps in its center panel.\n• Refined the Redline RPM gauge and added a startup sweep when live RPM connects.\n• Updated the REVX icon color pack and simplified map and layout settings.",
+          "downloadURL": "https://ne0n-apex.github.io/revx/Revx-0.8.19-57.ipa",
+          "size": 18342209,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "0.8.19",
           "buildVersion": "56",
           "date": "2026-12-24",
           "localizedDescription": "• Added six selectable REVX dashboards, including separate Apex and Circuit views.\n• Added an optional GPS speed limit indicator across all six layouts, with a red alert when speed is above a mapped limit. Coverage depends on available map data.\n• Circuit can show GPS speed or Apple Maps in its center panel.\n• Refined the Redline RPM gauge and added a startup sweep when live RPM connects.\n• Updated the REVX icon color pack and simplified map and layout settings.",

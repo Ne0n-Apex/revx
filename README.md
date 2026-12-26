@@ -67,7 +67,7 @@ New releases are published through the same AltStore source. Open **My Apps** in
 **Refresh All** renews app signing; it does not by itself mean a new Revx version has been installed. Check the version shown in Revx after updating. See [how source updates work](https://faq.altstore.io/developers/updating-apps).
 
 <!-- latest-release:start -->
-### Latest release — 0.8.19 (56) · December 24, 2026
+### Latest release — 0.8.19 (57) · December 24, 2026
 
 - Added six selectable REVX dashboards, including separate Apex and Circuit views.
 - Added an optional GPS speed limit indicator across all six layouts, with a red alert when speed is above a mapped limit. Coverage depends on available map data.
